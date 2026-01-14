@@ -1,0 +1,59 @@
+.ugc-section {
+  padding: 20px;
+  text-align: center;
+}
+
+.ugc-card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 290px;
+  justify-content: center;
+  background: #f9f6f3;
+  padding: 10px;
+  border-radius: 10px;
+  align-items: center;
+}
+
+.ugc-card img {
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.ugc-review {
+  max-width: 500px;
+}
+
+.ugc-rating {
+  color: #f5c518;
+  margin-bottom: 10px;
+}
+
+.ugc-review h4 {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.ugc-review span {
+  color: #777;
+}
+
+.ugc-nav button {
+  margin: 5px 5px 0 0;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .ugc-card {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+@media (max-width: 1052px) {
+  .ugc-card {
+    flex-direction: column;
+    gap: 20px;
+  }
+}

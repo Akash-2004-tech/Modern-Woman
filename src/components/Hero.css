@@ -1,0 +1,73 @@
+.hero {
+  background: linear-gradient(to right, #7b0000, #b00000);
+  color: white;
+  padding: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+.hero-left {
+  max-width: 45%;
+}
+.hero-left input {
+  width: 100%;
+  max-width: 320px;
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: none;
+  margin-bottom: 25px;
+}
+
+/* TEXT */
+.hero-left h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero-left p {
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+.hero-left button {
+  padding: 12px 30px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.hero-right {
+  display: flex;
+  gap: 15px;
+}
+
+.hero-right img {
+  height: 220px;
+  border-radius: 10px;
+}
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .hero-left {
+    max-width: 100%;
+  }
+
+  .hero-left h1 {
+    font-size: 32px;
+  }
+
+  .hero-right {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .hero-right img {
+    height: 160px;
+  }
+}

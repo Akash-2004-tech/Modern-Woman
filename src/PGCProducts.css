@@ -1,0 +1,53 @@
+.pgc-section {
+  padding: 20px;
+  text-align: center;
+}
+
+.pgc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.pgc-card {
+  background: #f9f6f3;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s;
+
+}
+
+.pgc-card:hover {
+  transform: scale(1.05);
+}
+.pgc-card img {
+  width: 80%;
+  height: 200px;
+  object-fit: contain;
+}
+
+.pgc-info {
+  padding: 10px;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.pgc-rating {
+  color: #f5c518;
+}
+
+@media (max-width: 768px) {
+  .pgc-grid {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  }
+  .pgc-card img {
+  width: 80%;
+  height: 100px;
+  object-fit: contain;
+}
+}
